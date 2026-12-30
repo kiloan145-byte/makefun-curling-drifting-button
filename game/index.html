@@ -3,57 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DRIFTING BUTTON — 3D Curling</title>
+<title>DRIFTING BUTTON — the house will not sit still</title>
 <style>
-  html,body{margin:0;height:100%;background:#071826;overflow:hidden;font-family:Verdana,Geneva,sans-serif}
-  #wrap{position:relative;width:100vw;height:100vh}
-  canvas{display:block;width:100%;height:100%}
-  #hud{display:none}
-  .panel{position:absolute;background:rgba(4,24,40,.78);border:2px solid rgba(140,220,255,.55);
-    border-radius:14px;padding:10px 14px;box-shadow:0 8px 30px rgba(0,0,0,.45)}
-  #score{top:16px;left:16px;min-width:300px}
-  #score h1{margin:0;font-size:30px;letter-spacing:2px;color:#bfeaff}
-  #score .sub{font-size:13px;color:#ffe9a8;margin-top:2px}
-  #line{font-size:19px;margin-top:8px;font-weight:bold}
-  #line .you{color:#ff5d5d}#line .rival{color:#ffd23f}
-  #meta{font-size:14px;margin-top:4px;color:#d9f4ff}
-  #help{left:16px;bottom:16px;font-size:14px;line-height:1.55;max-width:430px}
-  #help b{color:#ffe9a8}
-  #banner{top:16px;right:16px;text-align:right;font-size:17px;line-height:1.5}
-  #banner .big{font-size:24px;font-weight:bold;color:#ffe9a8}
-  #msg{left:50%;bottom:26px;transform:translateX(-50%);font-size:21px;font-weight:bold;
-    color:#fff;text-align:center;white-space:nowrap}
-  #powerWrap{right:22px;bottom:90px;width:34px;height:280px;padding:8px}
-  #power{position:absolute;left:8px;right:8px;bottom:8px;height:0%;border-radius:8px;
-    background:linear-gradient(to top,#35d07f,#ffd23f,#ff5d5d)}
-  #powerWrap span{position:absolute;top:-26px;left:0;right:0;text-align:center;font-size:12px}
+  /* Full-frame landscape sheet; the canvas paints its own HUD. */
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: #07263f; font-family: Verdana, Geneva, sans-serif;
+  }
+  #stage { position: relative; width: 100vw; height: 100vh; }
+  canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
 </style>
 </head>
 <body>
-<div id="wrap">
+<main id="stage">
+  <!-- 1280x800 logical playfield: hack on the left, drifting house right. -->
   <canvas id="c" width="1280" height="800"></canvas>
-  <div id="hud">
-    <div class="panel" id="score">
-      <h1>DRIFTING BUTTON</h1>
-      <div class="sub">The house is moving. Aim where it will be.</div>
-      <div id="line"><span class="you">YOU 0</span> &nbsp;·&nbsp; <span class="rival">RIVAL 0</span></div>
-      <div id="meta">End 1/4 · Hammer: YOU · Stones left 4–4</div>
-    </div>
-    <div class="panel" id="banner">
-      <div class="big" id="drift">HOUSE DRIFT →</div>
-      <div id="ghost">Ghost ring = button on arrival</div>
-      <div id="anchor">Anchor hammer: ready (H)</div>
-    </div>
-    <div class="panel" id="help">
-      <b>Mouse</b> aim · <b>hold + release</b> throw power<br>
-      <b>A / D</b> curl left / right · <b>move mouse fast</b> sweep<br>
-      <b>H</b> anchor hammer freezes the drifting house<br>
-      <b>R</b> restart match
-    </div>
-    <div class="panel" id="powerWrap"><span>POWER</span><div id="power"></div></div>
-    <div class="panel" id="msg">Aim at the ghost ring, not the button.</div>
-  </div>
-</div>
+</main>
 <script type="module" src="./src/main.js"></script>
 </body>
 </html>
