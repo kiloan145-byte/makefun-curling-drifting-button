@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/best-curling-game-20261228-2125/kiloan145-byte/makefun-curling-drifting-button/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 [![reward](https://make.fun/badge/best-curling-game-20261228-2125/kiloan145-byte/makefun-curling-drifting-button/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 
-**DRIFTING BUTTON** — a 3D curling game where the house itself drifts. The button slides on a slow tide across the sheet, a ghost ring shows where it will be when your stone arrives, and the hammer stone can anchor the house in place. Aim where the button *will be*, sweep the brush trail to bend your stone, and out-score the rival rink over 4 ends.
+**DRIFTING BUTTON** — a landscape top-down curling game where the house itself drifts. The big house slides on a slow tide across a full-frame sheet, a yellow ghost ring shows where the button will be when your stone arrives, and the hammer stone can anchor the house in place with a chain. Aim where the button *will be*, sweep with two sweepers and a wide brush trail to bend your stone, call takeouts against the AI rival, and out-score them over 4 ends × 4 stones with the hammer moving each end.
 
 ## Run it
 
