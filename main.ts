@@ -1,4 +1,4 @@
-// DRIFTING BUTTON hand-in: copy the landscape game and its four
+// RIVER TO THE BUTTON hand-in: copy the landscape game and its four
 // screenshots to the output folder, then write the dossier the judge reads.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -22,4 +22,4 @@ const dossier = buildDossier(outDir, {
   game_path_max_bytes: 1000,
 });
 writeFileSync(join(outDir, 'dossier.json'), dossier);
-console.log('DRIFTING BUTTON rebuild handed in: game/, screenshots/, dossier.json');
+console.log('RIVER TO THE BUTTON rebuild handed in: game/, screenshots/, dossier.json');
